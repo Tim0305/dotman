@@ -1,0 +1,13 @@
+[
+  {
+    "name": "Configuracion1",
+    "enabled": false,
+    "paths": {
+      "windows": [
+        "Configuracion1Dst"
+      ],
+      "linux": [],
+      "mac_os": []
+    }
+  }
+]

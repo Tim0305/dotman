@@ -1,0 +1,11 @@
+[
+  {
+    "name": "nombre",
+    "enabled": true,
+    "paths": {
+      "windows": ["C://...", "D://"],
+      "linux": [".", "/etc"],
+      "mac_os": ["/usuario", "."]
+    }
+  }
+]
