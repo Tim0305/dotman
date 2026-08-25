@@ -1,13 +1,13 @@
-# import typer
-# from ..console import *
+import typer
+from ..console import *
+from ..constants import BANNER, VERSION
+
+version_app = typer.Typer()
 
 
-# app = typer.Typer()
-
-
-# @app.command()
-# def version() -> None:
-#     print(banner)
-#     print()
-#     print("Dotman Version 1.0")
-#     print()
+@version_app.command()
+def version() -> None:
+    print(BANNER)
+    print()
+    print("Version " + VERSION)
+    print()
